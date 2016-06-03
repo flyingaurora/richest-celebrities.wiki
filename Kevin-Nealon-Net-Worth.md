@@ -1,0 +1,17 @@
+Kevin Nealon was born on the 18th November 1953, in St. Louis, Missouri, USA, and is a comedian and actor who rose to fame as a cast member of the television sketch comedy and variety show “Saturday Night Live” (1986 – 1995), which is a major source of [Kevin Nealon's net worth](http://celebritynetworths.org/kevin-nealon-net-worth/). Nealon has been active in the entertainment industry since 1984.
+
+![Kevin Nealon Net Worth](http://celebritynetworths.org/wp-content/uploads/2015/10/Kevin-Nealon-660x330.jpg)
+
+How much is the net worth of this actor? Currently, sources estimate that the wealth of Kevin Nealon stands at $8.5 million, accumulated during a career now spanning more than 30 years.
+
+To begin with, Nealon graduated with a degree in marketing from the University of the Sacred Heart, and did a variety of part-time jobs while establishing himself performing as a stand up comedian. Nealon debuted on television doing a stand-up routine for “The Tonight Show Starring Johnny Carson” (1984), then in 1986, he performed on “Saturday Night Live” and even managed to find a girlfriend, Dana Carvey, there, both joining the cast the same year. Later, Nealon became a full-time artist during the 1987-1988 season, and worked in the previously mentioned show for nine seasons, playing many characters among which were Mr. Subliminal (or Subliminal Message Man), Franz (Hans and Franz) along with Dana Carvey, Mr. No Depth Perception, the anchor of Weekend Update (where the motto was “That's news to me”) and many others. His net worth rose steadily.
+
+In 1991, he starred in the holiday movie “All I Want for Christmas” ., and subsequently Nealon  appeared in many feature films, including “Happy Gilmore” (1996), “Little Nicky” (2000), “Anger Management” (2003), “Daddy Day Care” (2003), “Good Boy!” (2003), “Grandma's Boy” (2006) and others. He has also appeared as a patient in a mental institution in the first season of “Monk” (2002). To add more, Nealon showed up in series including “3rd Rock from the Sun” (1999), “The Conspiracy Zone” (2002), “Curb Your Enthusiasm” (2005) and others. All contributed to his net worth.
+
+Nealon was also the host of “The World's Funniest Commercials” on TBS: in a similar performance to that of Bob Saget, Nealon tells bad jokes between each funny commercial. In 2009, he played Stuart Pearson, a responsible and strict father in the film “Small Invaders”. In 2011, he starred alongside Adam Sandler and Jennifer Aniston in the film “Just Go With It”. On the whole, all these appearances on television and cinema screens increased the net worth of Kevin Nealon steadily.
+
+Furthermore, a book written by Nealon chronicling his wife's experiences during pregnancy called “Yes, You're Pregnant, But What About Me?” (2008) has been published, also in Spanish, and which also added sums to the total size of Kevin Nealon's net worth.
+
+Finally, in the personal life of the actor, Kevin Nealon was married to Linda Dupree (1989-2003). He is now married to the actress Susan Yeagley. - the two married in Italy in 2005, and their son was born in 2007. Kevin claims to be a vegetarian. He plays guitar and banjo, and is a passionate golf player, and was formerly a rugby player (Connecticut Yankees RFC).
+
+Credits: [http://celebritynetworths.org/kevin-nealon-net-worth/](http://celebritynetworths.org/kevin-nealon-net-worth/)
