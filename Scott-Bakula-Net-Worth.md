@@ -1,0 +1,16 @@
+Scott Stewart Bakula was born on the 9th October 1954, in St. Louis, Missouri USA of part Czech descent, and is an actor perhaps best known for his most successful role landed so far as the character of Sam Beckett (television series “Quantum Leap” (1989 – 1993)), for which he has won the Golden Globe and four Viewers for Quality Television Awards as the Best Actor in Television Series Drama. Bakula has been active in the entertainment industry since 1986.
+
+![Scott Bakula net worth](http://celebritynetworths.org/wp-content/uploads/2015/10/Scott-Bakula-660x330.jpg)
+
+How much is the net worth of Scott Bakula? It has been reported that the current wealth of the actor stands at $10 million, accumulated during a career in acting now spanning almost 30 years.
+
+Bakula is the son of a lawyer, J. Stewart Bakula, and his wife, Sally Bakula. The boy was into  music and played in a band during his college years. Then, he began to study law at the University of Kansas, although he dropped out of it in order to pursue his career as a musician. In 1983, he debuted on Broadway in the role of Joe DiMaggio in the play “Marilyn, An American Fable”. His television career began with commercials for coffee and soda, however, it must be said that Bakula was very successful on the Broadway stage. At the time, he played in the Broadway musical “Romance”(1987 – 1988) being nominated for the Tony Award, which gave him an advantage in getting the starring role of Dr. Sam Beckett, in the TV series “Quantum Leap” (1989 – 1993),  playing with Dean Stockwell. Then, Bakula had a small but significant role in the sitcom “Murphy Brown” (1993 – 1996),  followed by several TV movies, as well as supporting roles in movies such as “Color of Night” (1994) alongside Bruce Willis; “Lord of Illusions” (1995) directed and written by Clive Barker.
+
+In 2001, appearances followed in the feature film “Life as a House” (2001). From 2001 to 2005 he played the character of Jonathan Archer in the science fiction television series” Star Trek: Enterprise” for which role Scott Bacula was nominated for three Saturn Awards as the Best Actor on Television (in 2002, 2003 and 2004). 
+Later, he played the role of Charlie Anderson in the musical “Shenandoah” (2006), which was performed in the historic Ford's Theatre in Washington.
+
+In 2014, Scott Bakula received a starring role as Dwayne Pride in the series “NCIS: New Orleans” (2014 – present), an offshoot of the series “NCIS” (2014), for which role of the actor was nominated for the People's Choice Award as the Favourite Actor in a New TV Series. All these mentioned roles have added significant sums to the total size of [Scott Bakula net worth](http://celebritynetworths.org/scott-bakula-net-worth/).
+
+Finally, in the personal life of the actor, he has been married twice and fathered four children, two with each wife. From 1981 to 1995, he was married to Krista Neumann. Since 1996, he has been married to the actress Chelsea Field.
+
+Credits: [http://celebritynetworths.org/scott-bakula-net-worth/](http://celebritynetworths.org/scott-bakula-net-worth/)
